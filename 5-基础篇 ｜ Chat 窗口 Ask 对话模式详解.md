@@ -2,7 +2,7 @@
 
 0.46 版本后统一合并为 Chat 窗口，现在分为 Ask、Edit、Agent 三种对话模式。统一在一个窗口的好处是，如果 Ask 模式讨论的内容，可以方便的切换为 Agent 模式直接将内容写到文件中。
 
-![image.png](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/e7e036fc531340bbb0c13f4c2b7dccb3~tplv-k3u1fbpfcp-jj-mark:1600:0:0:0:q75.jpg#?w=1032&h=572&s=53491&e=png&b=181818)
+![img_9.png](img_9.png)
 
 Ask 模式是 Cursor 中最基础的 AI 交互方式，主要用于帮助你理解和探索代码。它就像一个随时待命的 AI 助手，可以：
 
@@ -22,13 +22,13 @@ Ask 模式是 Cursor 中最基础的 AI 交互方式，主要用于帮助你理�
 
 例如，在 Ask 模式下，我们让 Cursor 帮我们写一个冒泡排序的代码，如果当前项目没有指定语言，Cursor 可能会随机选择一种语言，如下默认使用 TypeScript 写的。
 
-![image.png](https://p9-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/1d21495f1d434537be7f31f9bedb1b15~tplv-k3u1fbpfcp-jj-mark:1600:0:0:0:q75.jpg#?w=784&h=966&s=129825&e=png&b=181818)
+![img_10.png](img_10.png)
 
 我们让 Cursor 用 JavaScript 语言实现。
 
 接下来，我们新建一个 sort.js 文件，并添加到上下文，Apply 地方就会提示我们可以将代码应用到 sort.js 文件中。
 
-![image.png](https://p9-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/001536bc03da4e948dd58459929fb74b~tplv-k3u1fbpfcp-jj-mark:1600:0:0:0:q75.jpg#?w=1582&h=795&s=103331&e=png&b=181818)
+![img_11.png](img_11.png)
 
 当我们点击 Apply 按钮后，Cursor 会自动将代码应用到 sort.js 文件中。界面上会出现三个保存相关的选项：
 

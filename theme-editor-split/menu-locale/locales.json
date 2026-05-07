@@ -1,0 +1,20 @@
+{
+  "menus": {
+    "desktop": { "zh": "桌面", "en": "Desktop" },
+    "lockscreen": { "zh": "锁屏", "en": "Lock Screen" },
+    "statusbar": { "zh": "状态栏", "en": "Status Bar" },
+    "notification": { "zh": "通知", "en": "Notification" },
+    "settings": { "zh": "设置", "en": "Settings" },
+    "icon": { "zh": "图标", "en": "Icons" },
+    "static_wallpaper": { "zh": "静态壁纸", "en": "Static Wallpaper" },
+    "static_lockscreen": { "zh": "锁屏壁纸", "en": "Lock Screen Wallpaper" }
+  },
+  "elements": {
+    "home_wallpaper": { "zh": "桌面壁纸", "en": "Home Wallpaper" },
+    "lock_wallpaper": { "zh": "锁屏壁纸", "en": "Lock Screen Wallpaper" },
+    "status_bar_bg": { "zh": "状态栏背景色", "en": "Status Bar Background" },
+    "nav_bar_color": { "zh": "导航栏颜色", "en": "Navigation Bar Color" },
+    "icon_browser": { "zh": "浏览器图标", "en": "Browser Icon" },
+    "icon_camera": { "zh": "相机图标", "en": "Camera Icon" }
+  }
+}
